@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: Project_1
+  datasource:
+    username: postgres
+    password: password
+    driver-class-name: org.postgresql.Driver
+    url: jdbc:postgresql://localhost:5432/postgres
+  jpa:
+    generate-ddl: true
+    hibernate:
+      ddl-auto: update

@@ -1,0 +1,14 @@
+services:
+  db:
+    image: postgres:17-alpine3.24
+    container_name: postgres_db
+    environment:
+      POSTGRES_USERNAME: postgres
+      POSTGRES_PASSWORD: password
+    ports:
+      - "5432:5432"
+    networks:
+      - db_network
+
+networks:
+  db_network:
